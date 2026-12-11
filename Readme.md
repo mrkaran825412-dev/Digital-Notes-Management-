@@ -232,3 +232,9 @@ The program was tested with 13 test cases covering normal use, boundary conditio
 - [Reading and Writing Files](https://docs.python.org/3/tutorial/inputoutput.html)
 - [Errors and Exceptions](https://docs.python.org/3/tutorial/errors.html)
 - [os.path module](https://docs.python.org/3/library/os.path.html)
+- Project Mentor
+Mentored by: Mr. Satyaprakash Sethy
+
+GitHub: @SATYAPRAKASHSETHY
+
+Role: Python Mentor / Technical Guide
